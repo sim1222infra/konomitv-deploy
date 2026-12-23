@@ -1,6 +1,6 @@
 services:
   konomitv:
-    image: ghcr.io/tsukumijima/konomitv:latest@sha256:060676f6f9927ae3fae5c90d654f03b908c12bfcf086400c877027de4cbf25de
+    image: ghcr.io/tsukumijima/konomitv:latest@sha256:1bf9fab61d230e52800c293ac24e814f453aa9621268bdfdf9fb973413fa454b
     restart: unless-stopped
     volumes:
       - ./config.yaml:/code/config.yaml
